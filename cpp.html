@@ -1,31 +1,67 @@
-<!DOCTYPE html><html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>C++ Project - Smart Mobile Store</title><style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;text-align:center;background:#eaf3ff;color:#09265b}
-header{background:linear-gradient(110deg,#061a43,#064a9c);color:white;padding:22px}
-header h1{margin:4px}header p{margin:6px}
-nav{background:#071326;padding:14px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:8px}
-nav a:hover,nav a.active{background:#0878f9}
-main{max-width:1100px;margin:30px auto;padding:0 15px}
-.hero,.project{background:linear-gradient(130deg,#fff,#dceeff);border-radius:20px;padding:35px;box-shadow:0 8px 25px #193d7015}
-.hero h2{font-size:clamp(30px,5vw,48px);margin:12px}
-.hero p{font-size:20px}
-.hero img{width:min(100%,380px);height:260px;object-fit:contain}
-.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.card{background:white;border:1px solid #d5e5fa;border-radius:16px;padding:16px;box-shadow:0 5px 15px #173b7015}
-.card img{width:100%;height:210px;object-fit:contain}
-.card h3{font-size:22px;margin:12px 0 6px}
-.price{font-size:19px;font-weight:bold;color:#0878f9;margin:8px}
-.btn{display:inline-block;background:#0878f9;color:white;border:0;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:bold;cursor:pointer}
-.project{max-width:700px;margin:35px auto}.cpp-logo{font-size:60px;font-weight:bold;color:#0878f9}
-footer{background:#071326;color:white;padding:18px;margin-top:30px}
-@media(max-width:700px){.products{grid-template-columns:1fr}.card img{height:240px}.hero,.project{padding:22px}}
-</style></head><body>
-<header><h1>📱 Smart Mobile Store</h1><p>Buy Smart, Live Smart</p></header>
-<nav><a class="" href="index.html">Home</a>
-<a class="" href="mobiles.html">Mobiles</a>
-<a class="active" href="cpp.html">C++ Project</a></nav>
-<main><section class="project"><div class="cpp-logo">C++</div>
-<h2>Smart Mobile Store C++ Project</h2><p>View our C++ source code for billing system.</p>
-<a class="btn" href="main.cc" target="_blank">View C++ Source Code</a></section></main><footer>Smart Mobile Store | BSCS Project</footer></body></html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>C++ Project</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #eaf3ff;
+}
+header {
+    background: #003366;
+    color: white;
+    padding: 20px;
+}
+nav {
+    background: #111;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+.project {
+    background: white;
+    margin: 50px auto;
+    padding: 40px;
+    width: 80%;
+    border-radius: 12px;
+}
+button {
+    background: #008cff;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💻 C++ Project</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="mobiles.html">Mobiles</a>
+<a href="cpp.html">C++ Project</a>
+</nav>
+
+<div class="project">
+<h2>Smart Mobile Store in C++</h2>
+
+<p>This project is developed using C++.</p>
+
+<p>Customer can select mobile and calculate bill.</p>
+
+<a href="main.cc" target="_blank">
+<button>View C++ Source Code</button>
+</a>
+</div>
+
+</body>
+</html>
