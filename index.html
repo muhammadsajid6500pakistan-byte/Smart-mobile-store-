@@ -1,62 +1,103 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Smart Mobile Store</title>
 
     <style>
         body {
-            font-family: Arial;
-            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
             text-align: center;
+            margin: 0;
         }
 
-        h1 {
-            color: darkblue;
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 25px;
         }
 
-        .phone {
+        .container {
+            padding: 20px;
+        }
+
+        .mobile {
             background-color: white;
             margin: 15px;
-            padding: 15px;
+            padding: 20px;
             border-radius: 10px;
+            display: inline-block;
+            width: 220px;
         }
 
-        button {
-            background-color: blue;
+        .cpp-section {
+            background-color: #003366;
             color: white;
-            padding: 10px;
-            border: none;
+            padding: 30px;
+            margin: 20px;
+            border-radius: 12px;
+        }
+
+        .button {
+            background-color: #00aaff;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 15px;
         }
     </style>
 </head>
 
 <body>
 
-    <h1>Smart Mobile Store</h1>
+<header>
+    <h1>📱 Smart Mobile Store</h1>
+    <p>Buy Smart, Live Smart</p>
+</header>
 
-    <h2>Welcome to Our Shop</h2>
+<div class="container">
 
-    <div class="phone">
-        <h3>Samsung Galaxy</h3>
-        <p>Price: Rs. 50,000</p>
-        <button>Buy Now</button>
+    <h2>Our Mobiles</h2>
+
+    <div class="mobile">
+        <h3>Samsung</h3>
+        <p>Price: Rs. 50000</p>
     </div>
 
-    <div class="phone">
+    <div class="mobile">
         <h3>iPhone</h3>
-        <p>Price: Rs. 150,000</p>
-        <button>Buy Now</button>
+        <p>Price: Rs. 150000</p>
     </div>
 
-    <div class="phone">
+    <div class="mobile">
         <h3>Infinix</h3>
-        <p>Price: Rs. 35,000</p>
-        <button>Buy Now</button>
+        <p>Price: Rs. 35000</p>
     </div>
 
-    <h2>Contact Us</h2>
-    <p>Email: smartstore@gmail.com</p>
+</div>
+
+<div class="cpp-section">
+    <h2>💻 C++ Project</h2>
+
+    <p>Smart Mobile Store developed using C++</p>
+
+    <a href="main.cpp" target="_blank" class="button">
+        View C++ Source Code
+    </a>
+</div>
+
+<footer>
+    <p>Smart Mobile Store | BSCS Project</p>
+</footer>
 
 </body>
 </html>
